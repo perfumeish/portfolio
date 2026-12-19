@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="상현의 개발 포트폴리오. 웹 인터페이스와 Python 프로젝트, Docker 개발 환경을 소개합니다.">
+<link rel="icon" href="images/icon.svg">
+<title>상현 | 프론트엔드 개발자</title>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a><header><div class="wrap bar">
+<a class="logo" href="#home" aria-label="상현 홈"><svg width="33" height="32" viewBox="0 0 33 32" fill="currentColor"><path d="M0 28 11 4h9L9 28zm13 0L24 4h9L22 28z"/></svg> 상현</a>
+<nav id="menu"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<button id="theme" aria-label="다크 모드" aria-pressed="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 14A9 9 0 0 1 10 3a8 8 0 0 0 11 11Z"/></svg></button>
+<button id="burger" aria-label="메뉴" aria-expanded="false" aria-controls="menu">☰</button>
+</div></header>
+<main id="main">
+<section id="home"><div class="wrap hero"><div>
+<h1>안녕하세요,<br><strong>상현</strong>입니다.</h1>
+<p class="role" aria-label="Frontend Developer"><span aria-hidden="true"></span></p>
+<div class="actions"><a class="primary" href="#projects">프로젝트 보기 <span>↓</span></a><a href="#contact">연락하기 <span>↗</span></a></div>
+</div><img class="sculpt" src="images/knot.webp" alt="" width="1250" height="1250" fetchpriority="high"></div></section>
+<section id="about"><div class="wrap reveal"><h2>About Me</h2>
+<div class="bio"><img src="images/avatar.svg" alt="둥근 안경을 쓴 상현의 프로필 일러스트"><div><h3>입력부터 결과까지, 한 단계씩 살핍니다.</h3>
+<p>Python으로 영화 퀴즈와 패턴 인식 시뮬레이터를 만들었습니다. 웹에서도 같은 질문을 던집니다. 입력이 잘못되거나 응답이 늦을 때, 사용자가 다음에 할 일을 알 수 있을까요?</p></div></div></div></section>
+<section id="skills"><div class="wrap reveal"><h2>Skills</h2><ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Git</li><li>Python</li><li>Docker</li><li>NGINX</li></ul></div></section>
+<section id="projects"><div class="wrap"><div class="section-head"><h2>Projects</h2><a class="github"></a></div><div id="filters"></div><div id="repos" aria-live="polite"></div><button id="more" hidden aria-controls="repos" aria-expanded="false"></button></div></section>
+<section id="contact"><div class="wrap reveal"><div><h2>Contact</h2><p id="contactNote">프로젝트에 관한 질문이나 제안을 남겨주세요.</p><a class="github"></a></div>
+<form action="https://formspree.io/f/xzegayoe" method="post" novalidate>
+<label for="name">이름</label><input id="name" name="name" placeholder="이름을 입력해 주세요" autocomplete="name" aria-describedby="nameError" required><small id="nameError"></small>
+<label for="email">이메일</label><input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" aria-describedby="emailError" required><small id="emailError"></small>
+<label for="message">메시지</label><textarea id="message" name="message" rows="5" placeholder="어떤 이야기를 나누고 싶으신가요?" aria-describedby="messageError" required></textarea><small id="messageError"></small>
+<button class="primary">메시지 보내기 ↗</button><p role="status"></p></form></div></section>
+</main>
+<footer><div class="wrap">© 2026 상현 <a class="github"></a> · <a href="#contact">Contact</a></div></footer>
+<button id="top" aria-label="맨 위로" hidden>↑</button>
+</body></html>
